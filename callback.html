@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TikTok sign-in — finish on the Shorts page</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;color:#222}code{word-break:break-all;background:#f0f0f0;padding:8px;display:block;border-radius:6px;font-size:13px}</style></head><body>
+<h1>Almost done</h1>
+<p>Copy <strong>this page's full address</strong> (or just the code below) and paste it into the box on the Shorts page to finish connecting TikTok.</p>
+<h3>Code</h3><code id="c">…</code>
+<h3>Full URL</h3><code id="u">…</code>
+<script>
+const q=new URLSearchParams(location.search);
+document.getElementById('c').textContent=q.get('code')||'(no code in URL)';
+document.getElementById('u').textContent=location.href;
+</script>
+</body></html>
